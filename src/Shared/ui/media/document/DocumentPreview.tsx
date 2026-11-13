@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { FileIcon } from "../FileIcon";
 import { MediaOverlay } from "../MediaOverlay";
-import { MediaLightbox } from "../MediaLightbox"; 
+import { MediaLightbox } from "../MediaLightbox";
 import { revokeMediaItem, type MediaItem } from "../media.types";
 
 interface DocumentPreviewProps {
@@ -21,13 +21,13 @@ export function DocumentPreview({ items, onRemove, className = "" }: DocumentPre
                 {items.map((item, index) => (
                     <div
                         key={item.id}
-                        className="group relative flex items-center gap-3 rounded-lg border border-navy-700 bg-navy-950 px-3 py-2.5"
+                        className="group relative flex items-center gap-3 rounded-lg border border-[var(--media-border)] bg-[var(--media-bg-muted)] px-3 py-2.5"
                     >
                         <FileIcon fileName={item.title} className="h-5 w-5 shrink-0" />
 
                         <div className="min-w-0 flex-1">
-                            <p className="truncate text-sm text-white">{item.title}</p>
-                            <p className="text-xs text-slate-500">{item.fileSize ?? item.fileType}</p>
+                            <p className="truncate text-sm text-[var(--media-text)]">{item.title}</p>
+                            <p className="text-xs text-[var(--media-text-muted)]">{item.fileSize ?? item.fileType}</p>
                         </div>
 
                         <MediaOverlay

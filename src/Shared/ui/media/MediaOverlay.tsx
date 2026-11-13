@@ -31,7 +31,7 @@ export function MediaOverlay({
 }: MediaOverlayProps) {
   return (
     <div
-      className={`absolute inset-0 flex items-center justify-center gap-2 rounded-lg bg-navy-950/70 transition-opacity ${
+      className={`absolute inset-0 flex items-center justify-center gap-2 rounded-lg bg-[var(--media-overlay)] transition-opacity ${
         showOnHoverOnly
           ? "opacity-100 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:opacity-100 group-focus-within:opacity-100"
           : "opacity-100"
@@ -49,8 +49,8 @@ export function MediaOverlay({
             title={action.label}
             className={`flex h-9 w-9 items-center justify-center rounded-full transition-colors ${
               isDelete
-                ? "bg-rose-600/90 hover:bg-rose-500 text-white"
-                : "bg-navy-800/90 hover:bg-teal-600 text-white"
+                ? "bg-[var(--media-danger)] text-white hover:opacity-90"
+                : "bg-black/60 text-white hover:bg-[var(--media-accent)] hover:text-[var(--media-accent-text)]"
             }`}
           >
             <Icon className="h-4 w-4" />

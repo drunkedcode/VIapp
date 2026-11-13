@@ -437,3 +437,23 @@
     }
   }
 }
+
+/* ==========================================================================
+   6. MEDIA (subida y presentación de imágenes y documentos)
+   Los componentes de src/Shared/ui/media leen solo estas variables.
+   Para otro tema, redefinirlas en el contenedor de la pantalla.
+   ========================================================================== */
+
+:root {
+  --media-bg: var(--bg-card);
+  --media-bg-muted: var(--bg-page);
+  --media-border: var(--border-light);
+  --media-text: var(--text-dark);
+  --media-text-muted: var(--text-muted);
+
+  --media-accent: var(--brand-primary);
+  --media-accent-text: var(--brand-primary-text);
+
+  --media-danger: var(--color-danger);
+  --media-overlay: rgba(15, 23, 42, 0.7);
+}

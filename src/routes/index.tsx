@@ -9,7 +9,7 @@ import Feed from "@/Pages/vi/Feed/Feed";
 import Directory from "@/Pages/vi/Directory/Directory";
 import Camera from "@/Pages/vi/Camera/Camera";
 import Favorites from "@/Pages/vi/Favorites/Favorites";
-import Profile from "@/Pages/vi/Profile/Profile";
+import Profile from "@/Pages/vi/User/User";
 import Opportunities from "@/Pages/vi/Opportunities/Opportunities";
 import WelcomeBusiness from "@/Pages/Business/WelcomeBusiness";
 import BusinessCreate from "@/Pages/Business/Create/Create";
@@ -20,6 +20,7 @@ import Recover from "@/Pages/auth/partials/Recover";
 
 import TermsOfUse from "@/Pages/legal/TermsOfUse";
 import PrivacyPolicy from "@/Pages/legal/PrivacyPolicy";
+import CreateOpportunity from '@/Pages/vi/Opportunities/CreateOpportunity'
 
 // --- GUARDS DE PROTECCIÓN ---
 
@@ -82,6 +83,7 @@ export const router = createBrowserRouter([
           { path: "/favorites", element: <Favorites /> },
           { path: "/profile", element: <Profile /> },
           { path: "/oportunity", element: <Opportunities /> },
+          { path: '/oportunity/create', element: <CreateOpportunity /> },
           { path: "/business/create", element: <BusinessCreate /> },
         ],
       },
