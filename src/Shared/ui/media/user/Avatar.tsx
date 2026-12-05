@@ -29,7 +29,7 @@ export function Avatar({
 
     return (
         <div
-            className={`${sizeClass ?? SIZE_MAP[size]} flex shrink-0 items-center justify-center overflow-hidden border border-teal-500/30 bg-navy-800 ${
+            className={`${sizeClass ?? SIZE_MAP[size]} flex shrink-0 items-center justify-center overflow-hidden border border-[var(--media-border)] bg-[var(--media-bg-muted)] ${
                 roundedCorners ? 'rounded-xl' : 'rounded-full'
             }`}
         >
@@ -41,7 +41,7 @@ export function Avatar({
                     onError={() => setFailedUrl(avatarUrl)}
                 />
             ) : (
-                <span className="font-bold text-teal-300">
+                <span className="font-bold text-[var(--media-text)]">
                     {name ? name.charAt(0).toUpperCase() : '?'}
                 </span>
             )}

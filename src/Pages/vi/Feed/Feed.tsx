@@ -2,9 +2,9 @@ import type { ReactNode } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { LayoutGrid, Film, Tag } from 'lucide-react'
 import Tabs, { type TabItem } from '@/Shared/ui/Tabs/Tabs'
-import GeneralTab from './Tabs/GeneralTab'
-import ReelsTab from './Tabs/ReelsTab'
-import PromoTab from './Tabs/PromoTab'
+import GeneralTab from './tabs/GeneralTab'
+import ReelsTab from './tabs/ReelsTab'
+import PromoTab from './tabs/PromoTab'
 
 type TabKey = 'General' | 'Reels' | 'Promo'
 

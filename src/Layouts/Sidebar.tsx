@@ -81,7 +81,7 @@ export default function Sidebar() {
     { 
       label: 'Cadastrar meu Negócio', 
       icon: PlusCircle, 
-      to: '/business/create/welcome',
+      to: '/business/create/status',
       highlight: true
     },
     { label: 'Como funciona para Empresas', icon: Info, to: '/business/about' },

@@ -51,11 +51,11 @@ export function DocumentUpload({
             <button
                 type="button"
                 onClick={() => inputRef.current?.click()}
-                className="group flex w-full cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-navy-700 bg-navy-900/50 px-4 py-3 text-slate-300 transition hover:border-teal-500 hover:bg-navy-900"
+                className="group flex w-full cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[var(--media-border)] bg-[var(--media-bg-muted)] px-4 py-3 text-[var(--media-text-muted)] transition hover:border-[var(--media-accent)] hover:bg-[var(--media-bg)]"
             >
-                <FileText className="mb-1 h-7 w-7 text-teal-400 transition-transform group-hover:scale-110" />
-                <span className="text-xs font-semibold text-white">{title}</span>
-                <span className="mt-0.5 text-[10px] text-slate-400">{hint}</span>
+                <FileText className="mb-1 h-7 w-7 text-[var(--media-accent)] transition-transform group-hover:scale-110" />
+                <span className="text-xs font-semibold text-[var(--media-text)]">{title}</span>
+                <span className="mt-0.5 text-[10px] text-[var(--media-text-muted)]">{hint}</span>
             </button>
         </div>
     );

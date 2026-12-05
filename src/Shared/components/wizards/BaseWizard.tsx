@@ -1,4 +1,3 @@
-
 import { useCallback, useState, type ReactElement } from "react";
 import { Check } from "lucide-react";
 
@@ -8,6 +7,10 @@ export interface StepProps<T = any> {
     onChange: (value: T, valid: boolean) => void;
     attempt: number;
     data: Record<string, any>;
+    /** Avanzar al siguiente paso (valida el paso actual). Para pasos con hideFooterNav. */
+    onNext?: () => void;
+    /** Volver al paso anterior (o cancelar si es el primero). Para pasos con hideFooterNav. */
+    onBack?: () => void;
     [extra: string]: any;
 }
 
@@ -150,6 +153,8 @@ export default function BaseWizard({
                     onChange={handleStepChange}
                     attempt={attempt}
                     data={data}
+                    onNext={handleNext}
+                    onBack={handleBack}
                     {...stepProps}
                 />
             </div>

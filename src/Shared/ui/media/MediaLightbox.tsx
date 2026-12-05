@@ -49,7 +49,7 @@ export function MediaLightbox({ items, activeIndex, onClose, onNavigate }: Media
                 type="button"
                 onClick={onClose}
                 aria-label="Cerrar"
-                className="absolute right-4 top-4 z-10 cursor-pointer rounded-full border border-navy-700 bg-navy-900/80 p-2.5 text-white transition hover:bg-navy-800"
+                className="absolute right-4 top-4 z-10 cursor-pointer rounded-full border border-white/20 bg-black/60 p-2.5 text-white transition hover:bg-black/80"
             >
                 <X className="h-5 w-5" />
             </button>
@@ -59,7 +59,7 @@ export function MediaLightbox({ items, activeIndex, onClose, onNavigate }: Media
                     type="button"
                     onClick={(e) => { e.stopPropagation(); onNavigate(activeIndex - 1); }}
                     aria-label="Anterior"
-                    className="absolute left-4 z-10 cursor-pointer rounded-full border border-navy-700 bg-navy-900/80 p-3 text-white transition hover:bg-navy-800"
+                    className="absolute left-4 z-10 cursor-pointer rounded-full border border-white/20 bg-black/60 p-3 text-white transition hover:bg-black/80"
                 >
                     <ChevronLeft className="h-5 w-5" />
                 </button>
@@ -70,7 +70,7 @@ export function MediaLightbox({ items, activeIndex, onClose, onNavigate }: Media
                     type="button"
                     onClick={(e) => { e.stopPropagation(); onNavigate(activeIndex + 1); }}
                     aria-label="Siguiente"
-                    className="absolute right-4 z-10 cursor-pointer rounded-full border border-navy-700 bg-navy-900/80 p-3 text-white transition hover:bg-navy-800"
+                    className="absolute right-4 z-10 cursor-pointer rounded-full border border-white/20 bg-black/60 p-3 text-white transition hover:bg-black/80"
                 >
                     <ChevronRight className="h-5 w-5" />
                 </button>
@@ -78,11 +78,11 @@ export function MediaLightbox({ items, activeIndex, onClose, onNavigate }: Media
 
             <div
                 onClick={(e) => e.stopPropagation()}
-                className="relative flex max-h-[90vh] w-full max-w-4xl flex-col items-center rounded-2xl border border-navy-800 bg-navy-950 p-6 shadow-2xl"
+                className="relative flex max-h-[90vh] w-full max-w-4xl flex-col items-center rounded-2xl border border-[var(--media-border)] bg-[var(--media-bg)] p-6 shadow-2xl"
             >
                 <div className="mb-4 flex w-full items-center justify-between gap-4">
-                    <h3 className="max-w-[80%] truncate font-semibold text-white">{item.title}</h3>
-                    <span className="shrink-0 text-xs text-slate-400">
+                    <h3 className="max-w-[80%] truncate font-semibold text-[var(--media-text)]">{item.title}</h3>
+                    <span className="shrink-0 text-xs text-[var(--media-text-muted)]">
                         {activeIndex + 1} de {items.length}
                     </span>
                 </div>
@@ -98,10 +98,10 @@ export function MediaLightbox({ items, activeIndex, onClose, onNavigate }: Media
                         <iframe
                             src={item.url}
                             title={item.title}
-                            className="h-[70vh] w-full rounded-lg border border-navy-800 bg-white"
+                            className="h-[70vh] w-full rounded-lg border border-[var(--media-border)] bg-white"
                         />
                     ) : (
-                        <div className="flex h-[50vh] w-full flex-col items-center justify-center rounded-lg border border-navy-800 bg-navy-900/50 text-slate-400">
+                        <div className="flex h-[50vh] w-full flex-col items-center justify-center rounded-lg border border-[var(--media-border)] bg-[var(--media-bg-muted)] text-[var(--media-text-muted)]">
                             <p className="mb-4 text-sm">
                                 Vista previa no disponible para este formato ({item.fileType})
                             </p>
@@ -109,7 +109,7 @@ export function MediaLightbox({ items, activeIndex, onClose, onNavigate }: Media
                                 href={item.url}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="rounded-lg bg-teal-500 px-4 py-2 text-sm font-bold text-navy-950 transition-colors hover:bg-teal-400"
+                                className="rounded-lg bg-[var(--media-accent)] px-4 py-2 text-sm font-bold text-[var(--media-accent-text)] transition-opacity hover:opacity-90"
                             >
                                 Descargar / Abrir archivo
                             </a>

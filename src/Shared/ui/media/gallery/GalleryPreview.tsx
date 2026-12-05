@@ -24,7 +24,7 @@ export function GalleryPreview({
         {items.map((item, index) => (
           <div
             key={item.id}
-            className="group relative aspect-square overflow-hidden rounded-lg border border-navy-700 bg-navy-950"
+            className="group relative aspect-square overflow-hidden rounded-lg border border-[var(--media-border)] bg-[var(--media-bg-muted)]"
           >
             <img
               src={item.thumbnailUrl ?? item.url}
