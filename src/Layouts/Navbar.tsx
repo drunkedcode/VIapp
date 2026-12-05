@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
-import { Menu, MapPin, ChevronDown, ChevronLeft } from 'lucide-react'
+import { Menu, MapPin, ChevronDown, ChevronLeft, Eye } from 'lucide-react'
 
 import DropdownSelect from '@/Shared/ui/forms/DropdownSelect'
 import { useSidebarStore } from './store/useSidebarStore'
@@ -15,6 +15,9 @@ const NEIGHBORHOODS = [
 ]
 
 const CURRENT_LOCATION = '__current_location__'
+
+// Contador temporal hasta conectar la presencia online.
+const onlineCount = 0
 
 export default function Navbar() {
   const [selectedNeighborhood, setSelectedNeighborhood] = useState<
@@ -114,6 +117,32 @@ export default function Navbar() {
               alt="VI"
               className="hidden h-auto w-10 min-[400px]:block"
             />
+          </div>
+
+          {/* USUÁRIOS ONLINE */}
+          <div
+            className="flex shrink-0 items-center gap-1"
+            aria-label={`${onlineCount} pessoas online`}
+          >
+            <Eye
+              size={16}
+              className="shrink-0"
+              style={{ color: 'var(--navbar-accent)' }}
+            />
+
+            <span
+              className="text-xs font-bold tabular-nums"
+              style={{ color: 'var(--navbar-text)' }}
+            >
+              {onlineCount}
+            </span>
+
+            <span
+              className="text-xs"
+              style={{ color: 'var(--navbar-text)' }}
+            >
+              online
+            </span>
           </div>
 
           <div className="ml-auto flex shrink-0 items-center gap-2">

@@ -14,7 +14,7 @@ import {
 
 type BusinessStatus = "intro" | "pending" | "approved" | "rejected";
 
-interface WelcomeBusinessProps {
+interface StatusBusinessProps {
   status?: BusinessStatus;
   rejectionReason?: string;
   onAccessPanel?: () => void;
@@ -76,11 +76,11 @@ const CONTENT: Record<
   },
 };
 
-export default function WelcomeBusiness({
-  status = "intro",
+export default function StatusBusiness({
+  status = "rejected",
   rejectionReason,
   onAccessPanel,
-}: WelcomeBusinessProps) {
+}: StatusBusinessProps) {
   const navigate = useNavigate();
   const content = CONTENT[status];
 

@@ -22,6 +22,22 @@ export const SECONDARY_PAGES: SecondaryPage[] = [
     title: 'Bem-vindo',
     hideBottomNav: true,
   },
+  {
+    path: '/business/admin/myBusiness',
+    title: 'Meus Negocios',
+    hideBottomNav: true,
+  },
+  {
+    path: '/business/create/status',
+    title: 'Novo negocio',
+    hideBottomNav: true,
+  },
+  {
+    path: '/business/admin/analytics',
+    title: 'Analytics',
+    hideBottomNav: true,
+  }
+
 ]
 
 const matches = (pathname: string, path: string) =>
