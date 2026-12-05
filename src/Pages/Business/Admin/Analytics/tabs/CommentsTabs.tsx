@@ -5,7 +5,6 @@ import {
   Send,
   Check,
   Clock,
-  ChevronDown,
 } from 'lucide-react'
 
 type CommentStatus = 'pending' | 'answered'

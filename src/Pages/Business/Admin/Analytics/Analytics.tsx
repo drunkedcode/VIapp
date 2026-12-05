@@ -29,9 +29,7 @@ const CONTENT: Record<TabKey, (location: string, period: string) => ReactNode> =
   Followers: (location, period) => (
     <FollowersTab location={location} period={period} />
   ),
-  Comments: (location, period) => (
-    <CommentsTabs location={location} period= {period} /> 
-  )
+  Comments: () => <CommentsTabs />,
 }
 
 const isTabKey = (value: string | null): value is TabKey =>
